@@ -13,6 +13,7 @@
 # compare the numbers
 
 import random
+
 number = random.randrange(1, 10)
 userinput = 1
 while userinput != 0:

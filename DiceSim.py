@@ -15,7 +15,8 @@
 # function that randomly grabs a number within that range and prints
 # it.
 import random
+
 userinput = "y"
-while (userinput != "n"):
-    print(random.randrange(1,6))
+while userinput != "n":
+    print(random.randrange(1, 6))
     userinput = input("Do you want to play again? [Y/n] ")
